@@ -99,6 +99,7 @@ const STATS = {
 
 "Signed Agreements": 147,
 "Active Members": 145,
+    "Joined at Maxwell Place": 19,
 "Canceled": "2",
     "Signed Performance+": 59,
     "Signed Studio+": 59,
