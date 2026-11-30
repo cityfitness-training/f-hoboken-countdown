@@ -42,7 +42,7 @@
 // IMPORTANT: never put commas inside numbers (write 1496, not 1,496).
 // ============================================================
 const STATS = {
-  "Last Updated": "November 25, 9:00AM",
+  "Last Updated": "November 30, 9:00AM",
   "Month Label": "November",
 
   "Maxwell": {
