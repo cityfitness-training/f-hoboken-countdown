@@ -337,7 +337,7 @@ footer{text-align:center;font-size:12px;color:var(--slate);padding:36px 0 0;}
       <span class="bignum-of" id="fmGoal"></span>
     </div>
     <p class="bignum-label" id="bignumLabel">Active Members</p>
-     <p class="bignum-sub" id="joinedMaxwell" hidden></p>
+     
 <div class="stat-strip sub-strip">
 <div class="stat" id="statSignedBox">
 <div class="val" id="statSigned">—</div>
@@ -347,6 +347,7 @@ footer{text-align:center;font-size:12px;color:var(--slate);padding:36px 0 0;}
 <div class="val" id="statCanceled">—</div>
 <div class="lbl">Canceled</div>
 </div>
+   <div class="stat" id="joinedMaxwellBox" hidden><div class="val" id="joinedMaxwellVal">—</div><div class="lbl">Joined at Maxwell Place</div></div>
 </div>
     <div class="stat-strip">
       <div class="stat" id="statConversionBox">
@@ -536,7 +537,7 @@ const active = Number(c["Active Members"]) || 0;
 $("fmCount").textContent = activeEntered ? fmtNum(active) : "—";
   $("fmGoal").textContent = ""; // goal is measured on Signed Agreements, shown in Overall Progress below
   $("bignumLabel").textContent = isMonth ? "Active Members in " + mLabel : "Active Members";
-   const jmVal = base["Joined at Maxwell Place"], jm = $("joinedMaxwell"); if (has(jmVal)) { jm.textContent = "Joined at Maxwell Place: " + fmtNum(Number(jmVal)); jm.hidden = false; } else { jm.hidden = true; }
+   const jmVal = base["Joined at Maxwell Place"], jmBox = $("joinedMaxwellBox"); if (has(jmVal)) { $("joinedMaxwellVal").textContent = fmtNum(Number(jmVal)); jmBox.hidden = false; } else { jmBox.hidden = true; }
 $("statSigned").textContent = entered ? fmtNum(signed) : "—";
 $("statCanceled").innerHTML = canceledEntered
 ? fmtNum(canceled) + (signed > 0 ? " <small>(" + (canceled/signed*100).toFixed(1) + "%)</small>" : "")
