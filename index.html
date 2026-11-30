@@ -159,6 +159,7 @@ body{
   font-weight:700;
   margin:4px 0 0;
 }
+   .bignum-sub{font-size:13px;letter-spacing:0.06em;color:var(--tan);margin:6px 0 0;}
 .stat-strip{
   display:flex;
   justify-content:center;
@@ -336,6 +337,7 @@ footer{text-align:center;font-size:12px;color:var(--slate);padding:36px 0 0;}
       <span class="bignum-of" id="fmGoal"></span>
     </div>
     <p class="bignum-label" id="bignumLabel">Active Members</p>
+     <p class="bignum-sub" id="joinedMaxwell" hidden></p>
 <div class="stat-strip sub-strip">
 <div class="stat" id="statSignedBox">
 <div class="val" id="statSigned">—</div>
@@ -534,6 +536,7 @@ const active = Number(c["Active Members"]) || 0;
 $("fmCount").textContent = activeEntered ? fmtNum(active) : "—";
   $("fmGoal").textContent = ""; // goal is measured on Signed Agreements, shown in Overall Progress below
   $("bignumLabel").textContent = isMonth ? "Active Members in " + mLabel : "Active Members";
+   const jmVal = base["Joined at Maxwell Place"], jm = $("joinedMaxwell"); if (has(jmVal)) { jm.textContent = "Joined at Maxwell Place: " + fmtNum(Number(jmVal)); jm.hidden = false; } else { jm.hidden = true; }
 $("statSigned").textContent = entered ? fmtNum(signed) : "—";
 $("statCanceled").innerHTML = canceledEntered
 ? fmtNum(canceled) + (signed > 0 ? " <small>(" + (canceled/signed*100).toFixed(1) + "%)</small>" : "")
