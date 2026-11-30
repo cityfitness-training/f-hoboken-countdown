@@ -97,7 +97,7 @@ const STATS = {
     "Campaign Start": "2026-10-18",
     "Status Label": "Presale Open",
 
-"Signed Agreements": 147,
+"Signed Agreements": 164,
 "Active Members": 145,
     "Joined at Maxwell Place": 19,
 "Canceled": "2",
