@@ -51,7 +51,7 @@ const STATS = {
     "Campaign Start": "2026-07-06",
     "Status Label": "Presale Open",
 
-"Signed Agreements": ,
+"Signed Agreements": 1751,
 "Active Members": 1709,
 "Canceled": 42,
     "Signed Performance+": 597,
