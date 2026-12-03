@@ -67,8 +67,8 @@ const STATS = {
     "Reserved Members": 725,
 "Total Leads": 4451,
 "MTD Leads": "49",
-"Meta Leads": "",
-"Meta MTD Leads": "",
+"Meta Leads": "0",
+"Meta MTD Leads": "0",
 
     // ---- Current month only (Month Label above). Fill these in. ----
     "Month": {
@@ -85,8 +85,8 @@ const STATS = {
       "Signed Studio+ 3M": "1",
       "Signed Neighborhood 12M": "5",
       "Signed Neighborhood 3M": "1",
-      "Deposit Signed Count": "",
-      "Reserved Members": "",
+      "Deposit Signed Count": "0",
+      "Reserved Members": "0",
       "Total Leads": "49"
     }
   },
@@ -108,7 +108,7 @@ const STATS = {
     "Reserved Members": 0,
     "Total Leads": 1234,
     "MTD Leads": "24",
-    "Meta Leads": "",
-    "Meta MTD Leads": ""
+    "Meta Leads": "0",
+    "Meta MTD Leads": "0"
   }
 };
