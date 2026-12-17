@@ -42,7 +42,7 @@
 // IMPORTANT: never put commas inside numbers (write 1496, not 1,496).
 // ============================================================
 const STATS = {
-  "Last Updated": "December 11, 10:00AM",
+  "Last Updated": "December 17, 10:00AM",
   "Month Label": "December",
 
   "Maxwell": {
@@ -51,43 +51,43 @@ const STATS = {
     "Campaign Start": "2026-07-06",
     "Status Label": "Presale Open",
 
-"Signed Agreements": 1755,
-"Active Members": 1690,
-"Canceled": 65,
-    "Signed Performance+": 589,
-    "Signed Studio+": 568,
-    "Signed Neighborhood": 533,
-    "Signed Performance+ 12M": "569",
+"Signed Agreements": 1779,
+"Active Members": 1710,
+"Canceled": 69,
+    "Signed Performance+": 593,
+    "Signed Studio+": 573,
+    "Signed Neighborhood": 544,
+    "Signed Performance+ 12M": "573",
     "Signed Performance+ 3M": "20",
-    "Signed Studio+ 12M": "541",
+    "Signed Studio+ 12M": "546",
     "Signed Studio+ 3M": "27",
-    "Signed Neighborhood 12M": "502",
+    "Signed Neighborhood 12M": "513",
     "Signed Neighborhood 3M": "31",
     "Deposit Signed Count": 507,
     "Reserved Members": 725,
-"Total Leads": 4559,
-"MTD Leads": "159",
+"Total Leads": 4736,
+"MTD Leads": "341",
 "Meta Leads": "0",
 "Meta MTD Leads": "0",
 
     // ---- Current month only (Month Label above). Fill these in. ----
     "Month": {
       "Goal": 150,
-"Signed Agreements": "46",
-"Active Members": "46",
+"Signed Agreements": "66",
+"Active Members": "66",
 "Canceled": "0",
-      "Signed Performance+": "18",
-      "Signed Studio+": "12",
-      "Signed Neighborhood": "16",
-      "Signed Performance+ 12M": "18",
+      "Signed Performance+": "22",
+      "Signed Studio+": "17",
+      "Signed Neighborhood": "27",
+      "Signed Performance+ 12M": "22",
       "Signed Performance+ 3M": "0",
-      "Signed Studio+ 12M": "9",
+      "Signed Studio+ 12M": "14",
       "Signed Studio+ 3M": "3",
-      "Signed Neighborhood 12M": "12",
+      "Signed Neighborhood 12M": "23",
       "Signed Neighborhood 3M": "4",
       "Deposit Signed Count": "0",
       "Reserved Members": "0",
-      "Total Leads": "159"
+      "Total Leads": "341"
     }
   },
 
@@ -97,17 +97,17 @@ const STATS = {
     "Campaign Start": "2026-10-18",
     "Status Label": "Presale Open",
 
-"Signed Agreements": 207,
-"Active Members": 205,
+"Signed Agreements": 221,
+"Active Members": 219,
     "Joined at Maxwell Place": 26,
 "Canceled": "2",
-    "Signed Performance+": 73,
-    "Signed Studio+": 76,
-    "Signed Neighborhood": 33,
+    "Signed Performance+": 78,
+    "Signed Studio+": 84,
+    "Signed Neighborhood": 36,
     "Deposit Signed Count": 0,
     "Reserved Members": 0,
-    "Total Leads": 1298,
-    "MTD Leads": "86",
+    "Total Leads": 1434,
+    "MTD Leads": "244",
     "Meta Leads": "0",
     "Meta MTD Leads": "0"
   }
