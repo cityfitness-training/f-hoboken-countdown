@@ -82,7 +82,7 @@ const STATS = {
       "Signed Performance+ 12M": "35",
       "Signed Performance+ 3M": "7",
       "Signed Studio+ 12M": "26",
-      "Signed Studio+ 5M": "5",
+      "Signed Studio+ 3M": "5",
       "Signed Neighborhood 12M": "33",
       "Signed Neighborhood 3M": "7",
       "Deposit Signed Count": "0",
