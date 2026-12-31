@@ -42,7 +42,7 @@
 // IMPORTANT: never put commas inside numbers (write 1496, not 1,496).
 // ============================================================
 const STATS = {
-  "Last Updated": "December 31, 8:19AM",
+  "Last Updated": "December 31, 8:49AM",
   "Month Label": "December",
 
   "Maxwell": {
@@ -51,43 +51,43 @@ const STATS = {
     "Campaign Start": "2026-07-06",
     "Status Label": "Presale Open",
 
-"Signed Agreements": 1828,
-"Active Members": 1755,
-"Canceled": 73,
-    "Signed Performance+": 611,
-    "Signed Studio+": 587,
-    "Signed Neighborhood": 557,
-    "Signed Performance+ 12M": "584",
+"Signed Agreements": 1825,
+"Active Members": 1745,
+"Canceled": 80,
+    "Signed Performance+": 605,
+    "Signed Studio+": 584,
+    "Signed Neighborhood": 556,
+    "Signed Performance+ 12M": "578",
     "Signed Performance+ 3M": "27",
-    "Signed Studio+ 12M": "558",
-    "Signed Studio+ 3M": "29",
-    "Signed Neighborhood 12M": "523",
+    "Signed Studio+ 12M": "554",
+    "Signed Studio+ 3M": "30",
+    "Signed Neighborhood 12M": "522",
     "Signed Neighborhood 3M": "34",
     "Deposit Signed Count": 507,
     "Reserved Members": 725,
-"Total Leads": 4976,
-"MTD Leads": "595",
+"Total Leads": 4977,
+"MTD Leads": "596",
 "Meta Leads": "0",
 "Meta MTD Leads": "0",
 
     // ---- Current month only (Month Label above). Fill these in. ----
     "Month": {
       "Goal": 150,
-"Signed Agreements": "113",
-"Active Members": "113",
+"Signed Agreements": "114",
+"Active Members": "114",
 "Canceled": "0",
       "Signed Performance+": "42",
-      "Signed Studio+": "31",
+      "Signed Studio+": "32",
       "Signed Neighborhood": "40",
       "Signed Performance+ 12M": "35",
       "Signed Performance+ 3M": "7",
       "Signed Studio+ 12M": "26",
-      "Signed Studio+ 3M": "5",
+      "Signed Studio+ 3M": "6",
       "Signed Neighborhood 12M": "33",
       "Signed Neighborhood 3M": "7",
       "Deposit Signed Count": "0",
       "Reserved Members": "0",
-      "Total Leads": "595"
+      "Total Leads": "596"
     }
   },
 
@@ -103,7 +103,7 @@ const STATS = {
 "Canceled": "10",
     "Signed Performance+": 113,
     "Signed Studio+": 124,
-    "Signed Neighborhood": 47,
+    "Signed Neighborhood": 48,
     "Deposit Signed Count": 0,
     "Reserved Members": 0,
     "Total Leads": 1689,
