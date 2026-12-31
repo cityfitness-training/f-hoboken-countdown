@@ -42,7 +42,7 @@
 // IMPORTANT: never put commas inside numbers (write 1496, not 1,496).
 // ============================================================
 const STATS = {
-  "Last Updated": "December 31, 8:49AM",
+  "Last Updated": "December 31, 10:21AM",
   "Month Label": "December",
 
   "Maxwell": {
@@ -51,43 +51,43 @@ const STATS = {
     "Campaign Start": "2026-07-06",
     "Status Label": "Presale Open",
 
-"Signed Agreements": 1825,
-"Active Members": 1745,
+"Signed Agreements": 1824,
+"Active Members": 1744,
 "Canceled": 80,
-    "Signed Performance+": 605,
+    "Signed Performance+": 604,
     "Signed Studio+": 584,
     "Signed Neighborhood": 556,
-    "Signed Performance+ 12M": "578",
-    "Signed Performance+ 3M": "27",
+    "Signed Performance+ 12M": "576",
+    "Signed Performance+ 3M": "28",
     "Signed Studio+ 12M": "554",
     "Signed Studio+ 3M": "30",
     "Signed Neighborhood 12M": "522",
     "Signed Neighborhood 3M": "34",
     "Deposit Signed Count": 507,
     "Reserved Members": 725,
-"Total Leads": 4977,
-"MTD Leads": "596",
+"Total Leads": 4979,
+"MTD Leads": "598",
 "Meta Leads": "0",
 "Meta MTD Leads": "0",
 
     // ---- Current month only (Month Label above). Fill these in. ----
     "Month": {
       "Goal": 150,
-"Signed Agreements": "114",
-"Active Members": "114",
+"Signed Agreements": "115",
+"Active Members": "115",
 "Canceled": "0",
-      "Signed Performance+": "42",
+      "Signed Performance+": "43",
       "Signed Studio+": "32",
       "Signed Neighborhood": "40",
       "Signed Performance+ 12M": "35",
-      "Signed Performance+ 3M": "7",
+      "Signed Performance+ 3M": "8",
       "Signed Studio+ 12M": "26",
       "Signed Studio+ 3M": "6",
       "Signed Neighborhood 12M": "33",
       "Signed Neighborhood 3M": "7",
       "Deposit Signed Count": "0",
       "Reserved Members": "0",
-      "Total Leads": "596"
+      "Total Leads": "598"
     }
   },
 
@@ -101,13 +101,13 @@ const STATS = {
 "Active Members": 307,
     "Joined at Maxwell Place": 30,
 "Canceled": "10",
-    "Signed Performance+": 113,
+    "Signed Performance+": 114,
     "Signed Studio+": 124,
     "Signed Neighborhood": 48,
     "Deposit Signed Count": 0,
     "Reserved Members": 0,
-    "Total Leads": 1689,
-    "MTD Leads": "514",
+    "Total Leads": 1691,
+    "MTD Leads": "516",
     "Meta Leads": "0",
     "Meta MTD Leads": "0"
   }
